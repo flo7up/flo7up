@@ -1,26 +1,24 @@
 ---
 title: Florian Follonier
-description: Applied AI architect and hands-on builder at Microsoft
+description: Senior Forward Deployed Engineer for AI at Microsoft
 ---
 
-![Florian Follonier. Applied AI, built end to end. Agents, speech, markets, and robotics.](assets/profile-hero.svg)
+![Florian Follonier. Applied AI, built end to end. Agents, speech, forecasts, and robotics.](assets/profile-hero.svg)
 
 ## Applied AI, built end to end
 
-Applied AI architect and hands-on builder at Microsoft. I turn AI strategy into secure, operable systems.
+Senior Forward Deployed Engineer at Microsoft, building AI systems hands-on with customers. I turn AI strategy into secure, operable systems.
 
 I build agentic applications, evaluation tools, and data-driven products, with a focus on reproducible experiments and the engineering required to move from prototype to production.
 
 [Portfolio](https://www.florianfollonier.com/) · [LinkedIn](https://www.linkedin.com/in/florian-follonier/) · [AIUseCaseHub](https://www.aiusecasehub.com/)
 
-### Live products
+### Live product
 
-| [Rankoon](https://rankoon.xyz/)                                                                                                                                           | [PerpXray](https://perpxray.xyz/)                                                                                                                                      |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| <a href="https://rankoon.xyz/"><img src="assets/rankoon.png" width="360" alt="Rankoon home page with market-state gauges, live scan signals and the paper portfolio"></a> | <a href="https://perpxray.xyz/"><img src="assets/perpxray.png" width="360" alt="PerpXray start page where you paste a Hyperliquid address to analyze its trading"></a> |
-| Crypto signals, asset rankings, market research, and paper portfolios, backed by ML experiments and walk-forward validation.                                              | Read-only Hyperliquid trading analytics, from reconstructed positions to performance, trading behavior, and evidence-based insights.                                   |
-
-Rankoon is public-data research with simulated money, not investment advice. PerpXray needs no wallet connection or trading permissions.
+| [Peakobello](https://www.peakobello.ch/)                                                                                                                                       |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| <a href="https://www.peakobello.ch/"><img src="assets/peakobello.png" width="480" alt="Peakobello overview with Go, Wait or Skip view scores for Swiss summits by time of day"></a> |
+| Which Swiss summit is clear today? Go, Wait or Skip for 82 summits in and around Switzerland, today and the next four days, from MeteoSwiss forecasts updated every three hours. |
 
 ### Speech, agents, and robotics
 
@@ -41,6 +39,6 @@ Rankoon is public-data research with simulated money, not investment advice. Per
 
 ### What I work with
 
-`AI agents` `MCP` `RAG` `Speech AI` `Embodied agents` `ML ranking`
+`AI agents` `MCP` `RAG` `Speech AI` `Embodied agents`
 
 `Python` `TypeScript` `Microsoft Foundry` `Azure` `Evaluation` `Observability`
